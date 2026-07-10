@@ -1,0 +1,5 @@
+Planning information should cover a majority of battery specs in voltage & capacity -> cells in parallel/series
+
+This should be a collection of battery contruction information, BMS, and charging
+
+It'd be nice to build this as modularly as possible to permit expansion in an effort to spread costs out lol
